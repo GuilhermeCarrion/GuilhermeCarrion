@@ -28,7 +28,9 @@ Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (crédit
 - Multi-tenant, portal do aluno, webhooks com HMAC, RBAC e refresh token rotativo.
 - Ciclo completo com o cliente: levantamento, reuniões, testes de aceite e deploy.
 
-<sub>Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Vercel &nbsp;|&nbsp; código privado</sub>
+<img src="./assets/stack-moven.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, WhatsApp Cloud API, Vercel"/>
+
+<sub>Código privado.</sub>
 
 ### SaintSmoke
 **Catálogo online com pedidos via WhatsApp** · feito para um cliente · no ar desde agosto/2026
@@ -37,7 +39,9 @@ Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (crédit
 - Painel do gestor com pedidos, estoque sem erro manual e dashboard de vendas e lucro.
 - Limpeza automática de imagens sem uso no Vercel Blob para manter o custo baixo.
 
-<sub>Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Tailwind · Vercel &nbsp;|&nbsp; código privado</sub>
+<img src="./assets/stack-saintsmoke.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, Tailwind, Vercel"/>
+
+<sub>Código privado.</sub>
 
 ### [DevLog](https://github.com/GuilhermeCarrion/DevLog)
 **Gestão de projetos pessoal: tasks, sessões e canvas** · usado por mim e por colegas da faculdade
@@ -47,7 +51,7 @@ Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em
 - Gera o relatório técnico do TCC em .docx em menos de 1 segundo a partir das tasks, sem reescrever nada.
 - Monorepo NestJS + Next.js com testes e CI no GitHub Actions.
 
-<sub>NestJS · Next.js · Python · Prisma · PostgreSQL · Railway</sub>
+<img src="./assets/stack-devlog.svg" height="34" alt="NestJS, Next.js, Python, Prisma, PostgreSQL, GitHub Actions, Railway"/>
 
 <br/>
 
@@ -64,10 +68,4 @@ Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em
 
 <img src="./assets/divider-03.svg" width="100%" alt="03 / Stack"/>
 
-| Área | Tecnologias |
-|---|---|
-| **Linguagens** | TypeScript · JavaScript · SQL · Python · PHP · Java |
-| **Front e back** | React · Next.js · Angular · Tailwind · Node.js · NestJS · Express · Laravel |
-| **Dados** | PostgreSQL · Prisma · Drizzle · Redis |
-| **IA** | Vercel AI SDK · Mastra · Groq · agentes · saída estruturada com Zod |
-| **Infra** | Docker · Kubernetes · GitHub Actions · Vercel · Neon · Railway · Prometheus · Grafana |
+<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, PHP, Java, SQL, React, Next.js, Angular, Tailwind, Node.js, NestJS, Express, Laravel, PostgreSQL, Prisma, Drizzle, Redis, SQLite, Vercel AI SDK, Mastra, Groq, Zod, WhatsApp Cloud API, Docker, Kubernetes, GitHub Actions, Vercel, Neon, Railway, Prometheus, Grafana"/>
