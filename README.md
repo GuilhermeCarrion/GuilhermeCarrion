@@ -10,9 +10,7 @@
 
 <br/>
 
-```console
-guilherme@carrion:~$ cat sobre.md
-```
+<img src="./assets/divider-00.svg" width="100%" alt="00 / Sobre"/>
 
 Formado em Análise e Desenvolvimento de Sistemas (2026), com **3 sistemas próprios em produção** usados por clientes reais e mais de 1 ano em uma empresa de ERP comercial. Gosto de construir soluções sob medida: entender o problema com quem usa, automatizar o que é repetitivo, centralizar dados e tirar espaço do erro humano. Faço do levantamento ao deploy.
 
@@ -76,7 +74,4 @@ Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em
 
 <br/>
 
-```console
-guilherme@carrion:~$ exit
-logout · obrigado pela visita_
-```
+<img src="./assets/footer.svg" width="100%" alt="logout / obrigado pela visita"/>

@@ -194,6 +194,8 @@ def rethemestack(name: str) -> None:
 
 if __name__ == "__main__":
     write("header.svg", header())
+    write("divider-00.svg", divider("00", "Sobre", "cat sobre.md"))
+    write("footer.svg", divider("logout", "obrigado pela visita", "exit"))
     write("divider-01.svg", divider("01", "Em produção", "ls ./em-producao"))
     write("divider-02.svg", divider("02", "IA e automação", "ls ./ia-e-automacao"))
     write("divider-03.svg", divider("03", "Stack", "cat package.json"))
