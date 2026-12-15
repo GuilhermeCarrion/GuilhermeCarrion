@@ -25,6 +25,34 @@ def write(name: str, svg: str) -> None:
     print(f"{name}: {len(svg.encode()) / 1024:.1f} KB")
 
 
+def stack_icon(name: str) -> str:
+    """Reaproveita o ícone (path 24x24) do chip de mesmo nome em assets/stack.svg."""
+    s = (ASSETS / "stack.svg").read_text(encoding="utf-8")
+    for block in re.findall(r'<g class="chip".*?</text>\s*</g>', s, re.S):
+        if re.findall(r">([^<>]+)</text>", block)[-1] == name:
+            return re.search(r'scale\(0\.75\)">(.*?)</g>', block, re.S).group(1)
+    raise KeyError(name)
+
+
+def header_chips(cx: float, y: float) -> str:
+    """Linha de chips centralizada: com ícone quando existe, só texto quando não."""
+    items = [("Node.js", True), ("TypeScript", True), ("Next.js", True), ("integrações", False), ("IA aplicada", False)]
+    cw, h, gap, ico = 8.4, 32, 10, 16
+    widths = [round(len(n) * cw + (ico + 8 if i else 0) + 26) for n, i in items]
+    x = cx - (sum(widths) + gap * (len(items) - 1)) / 2
+    out = []
+    for (name, has_icon), w in zip(items, widths):
+        tx = x + 13
+        g = f'<rect x="{x:.1f}" y="{y}" width="{w}" height="{h}" fill="{PANEL}" fill-opacity=".94" stroke="#2c5a33"/>'
+        if has_icon:
+            g += f'<g transform="translate({tx:.1f},{y + (h - ico) / 2}) scale({ico / 24})">{stack_icon(name)}</g>'
+            tx += ico + 8
+        g += f'<text class="m" x="{tx:.1f}" y="{y + 21}" font-size="14" fill="{INK}">{name}</text>'
+        out.append(g)
+        x += w + gap
+    return "".join(out)
+
+
 # ---------------------------------------------------------------- banner
 def header() -> str:
     W, H, C = 1200, 380, 20  # largura, altura, tamanho da célula
@@ -118,7 +146,7 @@ def header() -> str:
     <text class="m" x="{nx}" y="214" font-size="68" font-weight="700" textLength="{name_w}" lengthAdjust="spacingAndGlyphs" fill="{PHOSPHOR}" filter="url(#glow)">{name}</text>
     <rect class="cur" x="{nx + name_w + 10}" y="164" width="34" height="58" fill="{PHOSPHOR}"/>
     <text class="m" x="{W / 2}" y="262" font-size="18" text-anchor="middle" fill="{INK}">Desenvolvedor Full Stack</text>
-    <text class="m" x="{W / 2}" y="292" font-size="15" text-anchor="middle" fill="{MUTED}">Node.js · TypeScript · Next.js · integrações · IA aplicada</text>
+    {header_chips(W / 2, 280)}
   </g>
 </g>
 
