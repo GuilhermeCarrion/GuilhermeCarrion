@@ -18,42 +18,40 @@ Procuro vagas de **Desenvolvedor, Engenheiro de Software, AI Engineer e Forward 
 
 <br/>
 
-<img src="./assets/divider-01.svg" width="100%" alt="01 / Em produção"/>
+<img src="./assets/divider-01.svg" width="100%" alt="01 / Projetos"/>
 
-### `>` Moven
-**SaaS de gestão de academias com WhatsApp** · no ar em uma academia de Araçatuba/SP · TCC
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (créditos e validade) num só lugar.
+<a href="https://appmoven.com.br"><img src="./assets/screen-moven.jpg" width="100%" alt="Painel do Moven: próxima aula, aulas do dia, alunos ativos, faturamento e disparos de WhatsApp"/></a>
 
-- Agendamento inteligente: a recorrência do aluno reserva sozinha os próximos 30 dias, só com vaga e crédito válido.
-- WhatsApp Cloud API oficial com fila de jobs: lembretes, confirmação de presença e aviso de pacote vencendo.
-- Multi-tenant, portal do aluno, webhooks com HMAC, RBAC e refresh token rotativo.
-- Ciclo completo com o cliente: levantamento, reuniões, testes de aceite e deploy.
+### Moven
+<img src="./assets/badge-moven.svg" height="28" alt="SaaS · em produção"/>
 
-<img src="./assets/stack-moven.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, WhatsApp Cloud API, Vercel"/>
+Gestão de academias: agenda, alunos, créditos e lembretes automáticos pelo WhatsApp. Meu TCC, no ar numa academia de verdade.
 
-<sub><code>[ código privado ]</code></sub>
+<img src="./assets/chips-moven.svg" width="100%" alt="Next.js, TypeScript, Prisma, PostgreSQL, WhatsApp Cloud API, Vercel"/>
 
-### `>` SaintSmoke
-**Catálogo online com pedidos via WhatsApp** · feito para um cliente · no ar desde agosto/2026
+**[`→ appmoven.com.br`](https://appmoven.com.br)**
 
-- O cliente escolhe modelo e sabor e cai no WhatsApp com a mensagem pronta. Acabou o pedido sem resposta.
-- Painel do gestor com pedidos, estoque sem erro manual e dashboard de vendas e lucro.
-- Limpeza automática de imagens sem uso no Vercel Blob para manter o custo baixo.
+</td>
+<td width="50%" valign="top">
 
-<img src="./assets/stack-saintsmoke.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, Tailwind, Vercel"/>
+<a href="https://dev-log-web-one.vercel.app/"><img src="./assets/screen-devlog.jpg" width="100%" alt="Home do DevLog: projetos ativos com tasks, sessões e notas"/></a>
 
-<sub><code>[ código privado ]</code></sub>
+### DevLog
+<img src="./assets/badge-devlog.svg" height="28" alt="Aberto para todos"/>
 
-### `>` [DevLog](https://github.com/GuilhermeCarrion/DevLog)
-**Gestão de projetos pessoal: tasks, sessões e canvas** · usado por mim e por colegas da faculdade
+Tasks, sessões e canvas para quem trabalha em blocos de horas. Gera o relatório do TCC em .docx a partir das tasks.
 
-Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em blocos de horas.
+<img src="./assets/chips-devlog.svg" width="100%" alt="NestJS, Next.js, Python, Prisma, PostgreSQL, GitHub Actions"/>
 
-- Gera o relatório técnico do TCC em .docx em menos de 1 segundo a partir das tasks, sem reescrever nada.
-- Monorepo NestJS + Next.js com testes e CI no GitHub Actions.
+**[`→ usar o DevLog`](https://dev-log-web-one.vercel.app/)** &nbsp; **[`→ código`](https://github.com/GuilhermeCarrion/DevLog)**
 
-<img src="./assets/stack-devlog.svg" height="34" alt="NestJS, Next.js, Python, Prisma, PostgreSQL, GitHub Actions, Railway"/>
+</td>
+</tr>
+</table>
 
 <br/>
 

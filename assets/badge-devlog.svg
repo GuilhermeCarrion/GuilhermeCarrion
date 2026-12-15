@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="177" height="28" viewBox="0 0 177 28" role="img" aria-label="aberto para todos">
+<defs><style>.m { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; }
+.p { transform-origin: 16px 14px; animation: p 1.8s ease-out infinite; } @keyframes p { from { transform: scale(1); opacity: .9; } to { transform: scale(2.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .p { animation: none; opacity: 0; } }</style></defs>
+<rect x=".5" y=".5" width="176" height="27" fill="#050806" stroke="#8aa287"/>
+<circle cx="16" cy="14" r="3.5" fill="none" stroke="#8aa287" stroke-width="1.5"/>
+<text class="m" x="30" y="18.5" font-size="13" fill="#8aa287">aberto para todos</text>
+</svg>

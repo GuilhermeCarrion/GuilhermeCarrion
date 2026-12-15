@@ -192,14 +192,53 @@ def rethemestack(name: str) -> None:
     print(f"{name}: recolorido")
 
 
+# ---------------------------------------------------------------- cards de projeto
+def chips(items: list[str], width: int = 560) -> str:
+    """Chips só de texto, quebrando linha dentro de `width` (meia coluna do README)."""
+    cw, h, gap, x, y, out = 7.8, 28, 8, 0, 0, []
+    for it in items:
+        w = round(len(it) * cw + 22)
+        if x and x + w > width:
+            x, y = 0, y + h + gap
+        out.append(f'<g class="c" style="animation-delay:{len(out) * 0.06:.2f}s"><rect x="{x + .5}" y="{y + .5}" width="{w}" height="{h}" fill="{PANEL}" stroke="{LINE}"/>'
+                   f'<text class="m" x="{x + 11}" y="{y + 19}" font-size="13" fill="{INK}">{it}</text></g>')
+        x += w + gap
+    H = y + h + 1
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{H}" viewBox="0 0 {width} {H}" role="img" aria-label="{', '.join(items)}">
+<defs><style>.m {{ font-family: {MONO}; }} .c {{ opacity: 0; animation: in .5s ease-out forwards; }} @keyframes in {{ to {{ opacity: 1; }} }}
+@media (prefers-reduced-motion: reduce) {{ .c {{ animation: none; opacity: 1; }} }}</style></defs>
+{''.join(out)}
+</svg>"""
+
+
+def badge(label: str, live: bool) -> str:
+    w, h = round(len(label) * 7.8 + 44), 28
+    color = PHOSPHOR if live else MUTED
+    dot = (f'<circle cx="16" cy="14" r="4" fill="{PHOSPHOR}"/><circle class="p" cx="16" cy="14" r="4" fill="none" stroke="{PHOSPHOR}"/>'
+           if live else f'<circle cx="16" cy="14" r="3.5" fill="none" stroke="{MUTED}" stroke-width="1.5"/>')
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label}">
+<defs><style>.m {{ font-family: {MONO}; }}
+.p {{ transform-origin: 16px 14px; animation: p 1.8s ease-out infinite; }} @keyframes p {{ from {{ transform: scale(1); opacity: .9; }} to {{ transform: scale(2.6); opacity: 0; }} }}
+@media (prefers-reduced-motion: reduce) {{ .p {{ animation: none; opacity: 0; }} }}</style></defs>
+<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" fill="{BG}" stroke="{color}"/>
+{dot}
+<text class="m" x="30" y="18.5" font-size="13" fill="{color}">{label}</text>
+</svg>"""
+
+
 if __name__ == "__main__":
     write("header.svg", header())
     write("divider-00.svg", divider("00", "Sobre", "cat sobre.md"))
     write("footer.svg", divider("logout", "obrigado pela visita", "exit"))
-    write("divider-01.svg", divider("01", "Em produção", "ls ./em-producao"))
+    write("divider-01.svg", divider("01", "Projetos", "ls ./projetos"))
     write("divider-02.svg", divider("02", "IA e automação", "ls ./ia-e-automacao"))
     write("divider-03.svg", divider("03", "Stack", "cat package.json"))
     write("btn-linkedin.svg", button("linkedin", "linkedin", solid=True))
     write("btn-email.svg", button("email", "e-mail"))
-    for n in ["stack.svg", "stack-moven.svg", "stack-saintsmoke.svg", "stack-devlog.svg"]:
-        rethemestack(n)
+    write("badge-moven.svg", badge("SaaS · em produção", live=True))
+    write("badge-devlog.svg", badge("aberto para todos", live=False))
+    write("chips-moven.svg", chips(["Next.js", "TypeScript", "Prisma", "PostgreSQL", "WhatsApp Cloud API", "Vercel"]))
+    write("chips-devlog.svg", chips(["NestJS", "Next.js", "Python", "Prisma", "PostgreSQL", "GitHub Actions"]))
+    rethemestack("stack.svg")
