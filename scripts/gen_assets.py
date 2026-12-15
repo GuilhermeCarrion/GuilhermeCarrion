@@ -228,6 +228,100 @@ def badge(label: str, live: bool) -> str:
 </svg>"""
 
 
+# ---------------------------------------------------------------- terminais animados (IA e automação)
+AMBER = "#e8c86a"
+
+
+def esc(t: str) -> str:
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def terminal(path: str, lines: list, step: float = 0.9, hold: float = 4.5) -> str:
+    """Janela de terminal cujas linhas aparecem uma a uma e o ciclo recomeça.
+
+    lines: lista de listas de (texto, cor). Uma linha vazia ([]) só dá uma pausa.
+    """
+    W, BAR, LH, PADX = 580, 36, 23, 18
+    H = BAR + 18 + LH * len(lines) + 14
+    D = step * len(lines) + hold  # duração do ciclo
+    rows, css = [], []
+    for i, segs in enumerate(lines):
+        if not segs:
+            continue
+        t = (i + 1) * step / D * 100
+        css.append(f"@keyframes l{i} {{ 0%,{t:.1f}% {{ opacity: 0; }} {t + .1:.1f}%,97% {{ opacity: 1; }} 100% {{ opacity: 0; }} }}"
+                   f" .l{i} {{ animation: l{i} {D:.1f}s steps(1) infinite; }}")
+        spans = "".join(f'<tspan fill="{c}">{esc(tx)}</tspan>' for tx, c in segs)
+        rows.append(f'<text class="m l{i}" x="{PADX}" y="{BAR + 23 + i * LH}" font-size="14.5" xml:space="preserve">{spans}</text>')
+    dots = "".join(f'<circle cx="{20 + k * 18}" cy="{BAR / 2}" r="5" fill="none" stroke="{LINE}" stroke-width="1.5"/>' for k in range(3))
+    tw = len(path) * 7.8
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(path)}">
+<defs><style>.m {{ font-family: {MONO}; }}
+{chr(10).join(css)}
+.cur {{ animation: blink 1.1s steps(1) infinite; }} @keyframes blink {{ 50% {{ opacity: 0; }} }}
+@media (prefers-reduced-motion: reduce) {{ text {{ animation: none !important; opacity: 1 !important; }} }}</style>
+<pattern id="sl" width="4" height="3" patternUnits="userSpaceOnUse"><rect y="2" width="4" height="1" fill="#000" fill-opacity=".25"/></pattern></defs>
+<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" fill="{BG}" stroke="{LINE}"/>
+<rect x="1" y="1" width="{W - 2}" height="{BAR - 1}" fill="{PANEL}"/>
+<line x1="1" y1="{BAR}" x2="{W - 1}" y2="{BAR}" stroke="{LINE}"/>
+{dots}
+<text class="m" x="84" y="{BAR / 2 + 4.5}" font-size="13" fill="{MUTED}">{esc(path)}</text>
+<rect class="cur" x="{84 + tw + 6}" y="{BAR / 2 - 7}" width="7" height="14" fill="{PHOSPHOR}"/>
+{chr(10).join(rows)}
+<rect x="1" y="{BAR + 1}" width="{W - 2}" height="{H - BAR - 2}" fill="url(#sl)"/>
+</svg>"""
+
+
+G, I, M, A = PHOSPHOR, INK, MUTED, AMBER
+TERMINAIS = {
+    "term-vetta.svg": ("~/ia/clinica-vetta", [
+        [("cliente › ", G), ("oi! quero marcar banho pro Thor", I)],
+        [("  n8n  ", A), ("▸ webhook do chat recebe a mensagem", M)],
+        [("  n8n  ", A), ("▸ Google Sheets: conversa desse telefone?", M)],
+        [("  groq ", A), ("▸ extrai { pet: Thor, serviço: banho, data: ? }", M)],
+        [("bot     › ", G), ("Claro! Que dia e horário fica bom?", I)],
+        [("cliente › ", G), ("sexta às 10h", I)],
+        [("  groq ", A), ("▸ dados completos, data no futuro ✓", M)],
+        [("  ✓ ", G), ("agendamento salvo · status ", I), ("Pendente", A)],
+        [("  painel ", G), ("▸ equipe aprova → ", M), ("Confirmado", G)],
+    ]),
+    "term-sql.svg": ("~/ia/sql-terminal-agent", [
+        [("Pergunta: ", G), ("quantos acessos tivemos por localização?", I)],
+        [],
+        [("SQL Sugerido:", M)],
+        [("SELECT location, COUNT(*) AS acessos", A)],
+        [("FROM access_log GROUP BY location;", A)],
+        [("Deseja executar SQL (S/N)? ", G), ("S", I)],
+        [("Resultado: ", M), ("resposta em português, só com os dados", I)],
+        [("Pergunta: ", G), ("apaga os logs antigos", I)],
+        [("✗ Comando bloqueado: DELETE", A), ("  (só leitura)", M)],
+    ]),
+    "term-blog.svg": ("~/ia/blog-ai", [
+        [("$ ", G), ('curl -X POST /posts/draft -d \'{"idea":"..."}\'', I)],
+        [("  mastra ", A), ("▸ agente redige título + post em Markdown", M)],
+        [("  groq   ", A), ("▸ gpt-oss-120b", M)],
+        [("  zod    ", A), ("▸ saída validada { title, content } ✓", M)],
+        [("← 201 ", G), ('{ "status": "draft" }', I)],
+        [],
+        [("$ ", G), ("curl -X PATCH /posts/42/approve", I)],
+        [("← 200 ", G), ('{ "status": "approved" }', I)],
+        [("  ✓ nada é publicado sem aprovação humana", G)],
+    ]),
+    "term-devops.svg": ("~/infra/api-devops", [
+        [("$ ", G), ("kubectl -n tarefas get pods", I)],
+        [("app-6d8f9c-2xk7q    1/1   ", I), ("Running", G)],
+        [("app-6d8f9c-9wq4m    1/1   ", I), ("Running", G)],
+        [("postgres-0          1/1   ", I), ("Running", G)],
+        [("redis-5b7d4-lp2tz   1/1   ", I), ("Running", G)],
+        [("  prometheus ", A), ("▸ http_requests_total ▁▂▃▅▆▅▃", M)],
+        [("$ ", G), ("curl /simulate/error   ", I), ("# ×300", M)],
+        [("⚠ Grafana → Discord: ", A), ("Taxa de erro alta (>10% 5xx)", I)],
+        [("  CI ", A), ("▸ smoke test ✓ · imagem publicada no GHCR", M)],
+    ]),
+}
+
+
 if __name__ == "__main__":
     write("header.svg", header())
     write("divider-00.svg", divider("00", "Sobre", "cat sobre.md"))
@@ -242,3 +336,10 @@ if __name__ == "__main__":
     write("chips-moven.svg", chips(["Next.js", "TypeScript", "Prisma", "PostgreSQL", "WhatsApp Cloud API", "Vercel"]))
     write("chips-devlog.svg", chips(["NestJS", "Next.js", "Python", "Prisma", "PostgreSQL", "GitHub Actions"]))
     rethemestack("stack.svg")
+    for name, (path, lines) in TERMINAIS.items():
+        write(name, terminal(path, lines))
+    write("chips-vetta.svg", chips(["n8n", "Groq", "Google Sheets", "Next.js", "Tailwind"]))
+    write("chips-sql.svg", chips(["Node.js", "Vercel AI SDK", "Groq", "Zod", "SQLite"]))
+    write("chips-blog.svg", chips(["Node.js", "Mastra", "Groq", "Zod", "PostgreSQL", "Docker"]))
+    write("chips-devops.svg", chips(["Docker", "Kubernetes", "Prometheus", "Grafana", "Redis", "GitHub Actions"]))
+    write("divider-02.svg", divider("02", "IA e automação", "ls ./ia-e-automacao"))

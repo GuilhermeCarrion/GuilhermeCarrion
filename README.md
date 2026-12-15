@@ -57,12 +57,52 @@ Tasks, sessões e canvas para quem trabalha em blocos de horas. Gera o relatóri
 
 <img src="./assets/divider-02.svg" width="100%" alt="02 / IA e automação"/>
 
-| Projeto | O que faz | Stack |
-|---|---|---|
-| [Clínica Vetta](https://github.com/GuilhermeCarrion/Clinica-Vetta) | Chatbot com IA que conversa com o cliente, extrai os dados e cria o agendamento; painel para a equipe aprovar | Next.js · IA |
-| [SQL Terminal Agent](https://github.com/GuilhermeCarrion/SQL-Terminal-Agent) | Agente text-to-SQL com saída estruturada e bloqueio de escrita | AI SDK · Groq · Zod |
-| [Blog-AI](https://github.com/GuilhermeCarrion/Blog-AI) | Agente que redige posts, valida com Zod e espera aprovação humana | Mastra · Groq · Node.js |
-| [API DevOps](https://github.com/GuilhermeCarrion/API-DevOps) | API com Docker e Kubernetes, métricas no Prometheus e alertas no Grafana | Docker · K8s · Grafana |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GuilhermeCarrion/Clinica-Vetta"><img src="./assets/term-vetta.svg" width="100%" alt="Terminal: cliente pede banho para o pet, n8n consulta o Google Sheets, a IA extrai os dados e o agendamento fica pendente até a equipe aprovar"/></a>
+
+### [Clínica Vetta](https://github.com/GuilhermeCarrion/Clinica-Vetta)
+Chatbot de agendamento para uma clínica veterinária. **Workflows no n8n** orquestram a conversa, a IA extrai os dados e a equipe aprova num painel.
+
+<img src="./assets/chips-vetta.svg" width="100%" alt="n8n, Groq, Google Sheets, Next.js, Tailwind"/>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GuilhermeCarrion/SQL-Terminal-Agent"><img src="./assets/term-sql.svg" width="100%" alt="Terminal: pergunta em português vira SELECT, roda com confirmação e um pedido de DELETE é bloqueado"/></a>
+
+### [SQL Terminal Agent](https://github.com/GuilhermeCarrion/SQL-Terminal-Agent)
+Pergunte em português, receba o SQL e a resposta. Só leitura: qualquer comando de escrita é bloqueado.
+
+<img src="./assets/chips-sql.svg" width="100%" alt="Node.js, Vercel AI SDK, Groq, Zod, SQLite"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GuilhermeCarrion/Blog-AI"><img src="./assets/term-blog.svg" width="100%" alt="Terminal: uma ideia vira rascunho gerado por agente, validado com Zod e publicado só após aprovação"/></a>
+
+### [Blog-AI](https://github.com/GuilhermeCarrion/Blog-AI)
+API em que um agente redige posts a partir de uma ideia. Nada vai ao ar sem aprovação humana.
+
+<img src="./assets/chips-blog.svg" width="100%" alt="Node.js, Mastra, Groq, Zod, PostgreSQL, Docker"/>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GuilhermeCarrion/API-DevOps"><img src="./assets/term-devops.svg" width="100%" alt="Terminal: pods rodando no Kubernetes, métricas no Prometheus e alerta do Grafana enviado ao Discord"/></a>
+
+### [API DevOps](https://github.com/GuilhermeCarrion/API-DevOps)
+API em Docker e Kubernetes com métricas no Prometheus e alertas do Grafana direto no Discord.
+
+<img src="./assets/chips-devops.svg" width="100%" alt="Docker, Kubernetes, Prometheus, Grafana, Redis, GitHub Actions"/>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
