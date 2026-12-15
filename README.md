@@ -3,12 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-carrion018/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:guilhermecarrion.dev@gmail.com">guilhermecarrion.dev@gmail.com</a>
+  <a href="https://www.linkedin.com/in/guilherme-carrion018/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="mailto:guilhermecarrion.dev@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="E-mail: guilhermecarrion.dev@gmail.com"/></a>
 </p>
 
 <br/>
+
+```console
+guilherme@carrion:~$ cat sobre.md
+```
 
 Formado em Análise e Desenvolvimento de Sistemas (2026), com **3 sistemas próprios em produção** usados por clientes reais e mais de 1 ano em uma empresa de ERP comercial. Gosto de construir soluções sob medida: entender o problema com quem usa, automatizar o que é repetitivo, centralizar dados e tirar espaço do erro humano. Faço do levantamento ao deploy.
 
@@ -18,7 +22,7 @@ Procuro vagas de **Desenvolvedor, Engenheiro de Software, AI Engineer e Forward 
 
 <img src="./assets/divider-01.svg" width="100%" alt="01 / Em produção"/>
 
-### Moven
+### `>` Moven
 **SaaS de gestão de academias com WhatsApp** · no ar em uma academia de Araçatuba/SP · TCC
 
 Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (créditos e validade) num só lugar.
@@ -30,9 +34,9 @@ Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (crédit
 
 <img src="./assets/stack-moven.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, WhatsApp Cloud API, Vercel"/>
 
-<sub>Código privado.</sub>
+<sub><code>[ código privado ]</code></sub>
 
-### SaintSmoke
+### `>` SaintSmoke
 **Catálogo online com pedidos via WhatsApp** · feito para um cliente · no ar desde agosto/2026
 
 - O cliente escolhe modelo e sabor e cai no WhatsApp com a mensagem pronta. Acabou o pedido sem resposta.
@@ -41,9 +45,9 @@ Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (crédit
 
 <img src="./assets/stack-saintsmoke.svg" height="34" alt="Next.js, TypeScript, Prisma, PostgreSQL, Neon, Tailwind, Vercel"/>
 
-<sub>Código privado.</sub>
+<sub><code>[ código privado ]</code></sub>
 
-### [DevLog](https://github.com/GuilhermeCarrion/DevLog)
+### `>` [DevLog](https://github.com/GuilhermeCarrion/DevLog)
 **Gestão de projetos pessoal: tasks, sessões e canvas** · usado por mim e por colegas da faculdade
 
 Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em blocos de horas.
@@ -69,3 +73,10 @@ Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em
 <img src="./assets/divider-03.svg" width="100%" alt="03 / Stack"/>
 
 <img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, PHP, Java, SQL, React, Next.js, Angular, Tailwind, Node.js, NestJS, Express, Laravel, PostgreSQL, Prisma, Drizzle, Redis, SQLite, Vercel AI SDK, Mastra, Groq, Zod, WhatsApp Cloud API, Docker, Kubernetes, GitHub Actions, Vercel, Neon, Railway, Prometheus, Grafana"/>
+
+<br/>
+
+```console
+guilherme@carrion:~$ exit
+logout · obrigado pela visita_
+```

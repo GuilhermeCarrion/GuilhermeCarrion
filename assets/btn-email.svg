@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="44" viewBox="0 0 114 44" role="img" aria-label="e-mail">
+<defs><style>.m { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; }</style></defs>
+<rect x=".5" y=".5" width="113" height="43" fill="#0a110c" stroke="#a7ef9e"/>
+<g transform="translate(18,13) scale(.75)"><g fill="none" stroke="#a7ef9e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></g>
+<text class="m" x="46" y="27" font-size="15" font-weight="500" fill="#a7ef9e">e-mail</text>
+</svg>
