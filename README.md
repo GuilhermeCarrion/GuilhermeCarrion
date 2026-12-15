@@ -1,34 +1,73 @@
-<h1>Olá! Eu sou o Guilherme, sou Desenvolvedor Javascript</h1>
-
-<p>
-🎓 Estudante de <strong>Análise e Desenvolvimento de Sistemas</strong><br>
-💻 Focado em <strong>Desenvolvimento Web</strong><br>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Guilherme Carrion, Desenvolvedor Full Stack. Node.js, TypeScript, Next.js, integrações e IA aplicada."/>
 </p>
 
----
-
-### 🧠 Sobre Mim 
-Atualmente, estou com foco na especialização de desenvolvimento web focado no **back-end**. Tenho trabalhado com **JavaScript** e estou estudando frameworks como **Node.js** para construção de APIs RESTful, manipulação de banco de dados, autenticação e organização de projetos. 
-
-Além disso, estou aprendendo **Java** com foco no framework **Spring Boot**, entendendo conceitos importantes como **injeção de dependência**, **JPA**, **camadas de aplicação (DTO, Service, Repository)** e boas práticas de desenvolvimento.
-
-Já planejo dar continuidade à minha formação com uma **pós-graduação em Engenharia de Software**, visando me especializar em arquitetura de sistemas, testes, design patterns e metodologias ágeis.
-
----
-
-### 🚀 Principais Tecnologias
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" alt="Spring Boot"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-carrion018/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:guilhermecarrion.dev@gmail.com">guilhermecarrion.dev@gmail.com</a>
 </p>
 
-### 📫 Contato
+<br/>
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/guilherme-carrion018/)
-- 📬 guilhermeccribeiro@gmail.com
+Formado em Análise e Desenvolvimento de Sistemas (2026), com **3 sistemas próprios em produção** usados por clientes reais e mais de 1 ano em uma empresa de ERP comercial. Gosto de construir soluções sob medida: entender o problema com quem usa, automatizar o que é repetitivo, centralizar dados e tirar espaço do erro humano. Faço do levantamento ao deploy.
+
+Procuro vagas de **Desenvolvedor, Engenheiro de Software, AI Engineer e Forward Deployed Engineer**.
+
+<br/>
+
+<img src="./assets/divider-01.svg" width="100%" alt="01 / Em produção"/>
+
+### Moven
+**SaaS de gestão de academias com WhatsApp** · no ar em uma academia de Araçatuba/SP · TCC
+
+Tirou a academia das planilhas e dos cadernos: alunos, agenda e pacotes (créditos e validade) num só lugar.
+
+- Agendamento inteligente: a recorrência do aluno reserva sozinha os próximos 30 dias, só com vaga e crédito válido.
+- WhatsApp Cloud API oficial com fila de jobs: lembretes, confirmação de presença e aviso de pacote vencendo.
+- Multi-tenant, portal do aluno, webhooks com HMAC, RBAC e refresh token rotativo.
+- Ciclo completo com o cliente: levantamento, reuniões, testes de aceite e deploy.
+
+<sub>Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Vercel &nbsp;|&nbsp; código privado</sub>
+
+### SaintSmoke
+**Catálogo online com pedidos via WhatsApp** · feito para um cliente · no ar desde agosto/2026
+
+- O cliente escolhe modelo e sabor e cai no WhatsApp com a mensagem pronta. Acabou o pedido sem resposta.
+- Painel do gestor com pedidos, estoque sem erro manual e dashboard de vendas e lucro.
+- Limpeza automática de imagens sem uso no Vercel Blob para manter o custo baixo.
+
+<sub>Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Tailwind · Vercel &nbsp;|&nbsp; código privado</sub>
+
+### [DevLog](https://github.com/GuilhermeCarrion/DevLog)
+**Gestão de projetos pessoal: tasks, sessões e canvas** · usado por mim e por colegas da faculdade
+
+Mistura de Jira, Scrum e Excalidraw, pensada para quem só consegue trabalhar em blocos de horas.
+
+- Gera o relatório técnico do TCC em .docx em menos de 1 segundo a partir das tasks, sem reescrever nada.
+- Monorepo NestJS + Next.js com testes e CI no GitHub Actions.
+
+<sub>NestJS · Next.js · Python · Prisma · PostgreSQL · Railway</sub>
+
+<br/>
+
+<img src="./assets/divider-02.svg" width="100%" alt="02 / IA e automação"/>
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [Clínica Vetta](https://github.com/GuilhermeCarrion/Clinica-Vetta) | Chatbot com IA que conversa com o cliente, extrai os dados e cria o agendamento; painel para a equipe aprovar | Next.js · IA |
+| [SQL Terminal Agent](https://github.com/GuilhermeCarrion/SQL-Terminal-Agent) | Agente text-to-SQL com saída estruturada e bloqueio de escrita | AI SDK · Groq · Zod |
+| [Blog-AI](https://github.com/GuilhermeCarrion/Blog-AI) | Agente que redige posts, valida com Zod e espera aprovação humana | Mastra · Groq · Node.js |
+| [API DevOps](https://github.com/GuilhermeCarrion/API-DevOps) | API com Docker e Kubernetes, métricas no Prometheus e alertas no Grafana | Docker · K8s · Grafana |
+
+<br/>
+
+<img src="./assets/divider-03.svg" width="100%" alt="03 / Stack"/>
+
+| Área | Tecnologias |
+|---|---|
+| **Linguagens** | TypeScript · JavaScript · SQL · Python · PHP · Java |
+| **Front e back** | React · Next.js · Angular · Tailwind · Node.js · NestJS · Express · Laravel |
+| **Dados** | PostgreSQL · Prisma · Drizzle · Redis |
+| **IA** | Vercel AI SDK · Mastra · Groq · agentes · saída estruturada com Zod |
+| **Infra** | Docker · Kubernetes · GitHub Actions · Vercel · Neon · Railway · Prometheus · Grafana |
